@@ -1,0 +1,9 @@
+﻿.idea/
+__pycache__/
+*.pyc
+.env
+.venv/
+VirtualEnvironment/
+memory.json
+vector_memory.json
+chroma_db/
